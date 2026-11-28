@@ -6,24 +6,25 @@
     <meta name="description" content="Explore my frontend development portfolio featuring projects built with HTML, CSS, Tailwind CSS, JavaScript, and modern web tools." />
     <link rel="icon" type="image/svg+xml" href="/My-Portfolio/favicon.png" />
     <title>Portfolio | Anna Zakharova</title>
-  <script type="module" crossorigin src="/My-Portfolio/assets/portfolio-JY8DjYxg.js"></script>
-  <link rel="modulepreload" crossorigin href="/My-Portfolio/assets/main-DuEKxVJH.js">
-  <link rel="stylesheet" crossorigin href="/My-Portfolio/assets/main-Bnx69Bkh.css">
+  <script type="module" crossorigin src="/My-Portfolio/assets/portfolio-j5HdcbEx.js"></script>
+  <link rel="modulepreload" crossorigin href="/My-Portfolio/assets/main-CsCG3QYl.js">
+  <link rel="stylesheet" crossorigin href="/My-Portfolio/assets/main-CcALjIJy.css">
 </head>
 <body>
 
-
 <!--  header -->
-<header class="sticky top-0 left-0 z-20 bg-(--color-block-main)  dark:bg-(--color-secondary-lightBrown2) h-[60px] flex items-center">
+<!--  header -->
+<header class="sticky top-0 left-0 z-20 bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) h-[60px] flex items-center">
     <div class="container w-full">
-        <nav class="flex items-center justify-between">
-            <a href="./index.html"  target="_blank" class="header-logo"  ><div class="w-[38px] h-auto"><img alt="Main page - Anna Zakharova" class="w-[38px] h-auto cover" src="/My-Portfolio/assets/logo-DWtN4wd1.png"></div></a>
-            <div class="header-nav flex items-center gap-[60px] tracking-[1.2px]">
-                <a href="./index.html#about" target="_blank" data-i18n="nav.about">ABOUT ME</a>
-                <a href="./index.html#skills" target="_blank" data-i18n="nav.skills">SKILLS</a>
-                <a href="./portfolio.html"  data-i18n="nav.portfolio">PORTFOLIO</a>
-                <a href="./index.html#contacts" target="_blank" data-i18n="nav.contacts">CONTACTS</a>
-
+        <nav class=" flex items-center justify-between">
+            <a class="header-logo"  href="./index.html"  ><div class="w-[38px] h-auto"><img alt="Main page - Anna Zakharova" class="w-[38px] h-auto cover" src="/My-Portfolio/assets/logo-DWtN4wd1.png"></div></a>
+            <div class=" flex items-center gap-[60px] tracking-[1.2px]">
+                <div class="hidden lg:flex header-nav  items-center gap-[60px] tracking-[1.2px]">
+                    <a href="#about" data-i18n="nav.about">ABOUT ME</a>
+                    <a href="#skills" data-i18n="nav.skills">SKILLS</a>
+                    <a href="./portfolio.html" target="_blank" data-i18n="nav.portfolio">PORTFOLIO</a>
+                    <a href="#contacts" data-i18n="nav.contacts">CONTACTS</a>
+                </div>
 
                 <div class="flex items-center justify-between gap-[14px]">
                     <!--          theme-->
@@ -102,16 +103,160 @@
                         </ul>
                     </div>
 
+                    <div class="block lg:hidden w-[30px] h-[30px] relative">
+                        <a id="burger-btn" class="block lg:hidden w-[30px] h-[30px] relative cursor-pointer"
+                        >
+                            <img class="w-[30px] h-[30px]" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAATBJREFUeJztmEFKw1AURe8LgkIhTu3MpbgMxU1YnKlzd1Jchktx1nkg0om+TjruK5h4SHLP+BNOTuiH28hMLZmGFqBxAFqAxgFoARoHoAVoHIAWoHEAWoDGAWgBmsUHuChPfH1edX3znsp7STfjK/2dlHaN9NGu8kW3d/tTZ8sAx5d/Gk5vfEJap7Tp+shWej51tvwJHL/8JEnpsToz6zsgpJ/qTBkgpO0wOv9PRpTu5R3QrvK160O/0kNI62HUxiWlXWRury+/36qz4T9FF44D0AI0DkAL0DgALUDjNVg9zGvQa3C6eA16DXoNlsz6DjgHB6AFaByAFqBxAFqAxmuwepjXoNfgdPEa9Br0GiyZ9R1wDg5AC9A4AC1A4wC0AI0D0AI0DkAL0DgALUCz+AAHRLiD5EAIdEUAAAAASUVORK5CYII=" alt="Burger menu">
+                        </a> </div>
+                    <aside id="mobile-sidebar" class="hidden pointer-events-none translate-x-4 pointer-events-none
+    transition-all duration-300 ease-out absolute right-0 top-[60px] flex lg:hidden  min-w-[200px] max-w-[250px] w-full bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) py-[40px]">
+
+                        <div class="flex flex-col gap-[35px]">
+
+                            <div class="flex flex-col  items-start justify-start gap-[20px]">
+                                <div class="flex flex-col  items-start justify-start gap-[14px] px-[30px]">
+                                    <div class="flex items-end justify-start gap-[8px]">
+                                        <div class="w-[20px] h-[20px] "><img class="w-[20px] h-[20px] animate-bounce" src="data:image/png;base64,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" alt="location Sumy"></div>
+                                        <span data-i18n="sidebar.location" class=" font-medium text-[12px] text-(--color-text-light) dark:text-(--color-cream)">Sumy, Ukraine</span>
+                                    </div>
+
+                                    <div class="flex items-end justify-start gap-[8px]">
+                                        <div class="w-[20px] h-[20px]"><img src="data:image/png;base64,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" alt="birthday"></div>
+                                        <span data-i18n="sidebar.age" class="font-medium text-[12px] text-(--color-text-light) dark:text-(--color-cream)">23 y.o.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="flex flex-col items-center justify-center gap-[25px]">
+
+                                <div class="relative w-full h-[2px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown) ">
+                                    <div class="bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) p-[8px] absolute top-[-24px] left-[30px]">
+                                        <span data-i18n="sidebar.languages_title" class="font-medium uppercase text-[14px] text-(--color-text-soft)">Languages</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center justify-between gap-[20px] px-[10px]">
+
+                                    <div class="flex flex-col gap-[7px] items-center">
+                                        <div class="gradient-circle relative w-[50px] h-[50px] rounded-[50%]">
+                                            <div class="circle-language flex items-center justify-center absolute inset-[4px] rounded-[50%] bg-white dark:bg-(--color-secondary-dark-light)">
+                                                <span data-i18n="sidebar.native" class="font-bold text-[10px] leading-none text-(--color-main) dark:text-(--color-cream)">native</span>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <span data-i18n="sidebar.lang_ua" class="font-medium text-[11px] leading-tight text-(--color-text-light) dark:text-(--color-cream)">Ukraine</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col gap-[7px] items-center justify-center">
+                                        <div class="gradient-circle relative w-[50px] h-[50px] rounded-[50%]">
+                                            <div class="flex items-center justify-center absolute inset-[4px] rounded-[50%] bg-white dark:bg-(--color-secondary-dark-light)">
+                                                <span class="font-bold text-[13px] leading-none text-(--color-main) dark:text-(--color-cream)">B2</span>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <span data-i18n="sidebar.lang_en" class="font-medium text-[11px] leading-tight text-(--color-text-light) dark:text-(--color-cream)">English</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="flex flex-col gap-[25px]">
+
+                                <div class="relative w-full h-[2px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown) ">
+                                    <div class="bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) p-[8px] absolute top-[-24px] left-[30px]">
+                                        <span data-i18n="sidebar.skills_title" class="font-medium uppercase text-[14px] text-(--color-text-soft) ">Skills</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col gap-[20px] px-[30px]">
+
+                                    <div class="flex flex-col gap-[3px] w-[190px]">
+                                        <div class="flex justify-between gap-[5px] items-center">
+                                            <span  class="text-[10px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">HTML/SCC/SAAS/Tailwind</span>
+                                            <span  class="text-[10px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">90%</span>
+                                        </div>
+                                        <div class="progress-container w-[190px] h-[9px] rounded-[5px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown)">
+                                            <div class=" relative overflow-hidden w-[180px] h-[9px] rounded-[5px] bg-red-600 dark:bg-(--color-secondary-dark-beige)">
+                                                <div class="progress-shine absolute top-0 bottom-0 w-[180px] bg-gradient-to-r from-transparent via-white/60 to-transparent -translate-x-full"></div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col gap-[3px] w-[190px]">
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">JavaScript/TypeScript</span>
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">80%</span>
+                                        </div>
+                                        <div class="progress-container w-[190px]  h-[9px] rounded-[5px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown)">
+                                            <div class=" relative overflow-hidden  w-[165px] h-[9px] rounded-[5px] bg-yellow-400 dark:bg-(--color-secondary-dark-beige)">
+
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col gap-[3px] w-[190px]">
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">React</span>
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">80%</span>
+                                        </div>
+                                        <div class="progress-container w-[190px]  h-[9px] rounded-[5px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown)">
+                                            <div class=" relative overflow-hidden w-[165px] h-[9px] rounded-[5px] bg-green-400 dark:bg-(--color-secondary-dark-beige)">
+                                                <div class="progress-shine absolute top-0 bottom-0 w-[180px] bg-gradient-to-r from-transparent via-white/60 to-transparent -translate-x-full"></div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col gap-[25px]">
+                                <div class="relative  w-full h-[2px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown) ">
+                                    <div class="bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2)  p-[8px] absolute top-[-24px] left-[30px]">
+                                        <span data-i18n="sidebar.hobbies_title" class="font-medium uppercase text-[14px] text-(--color-text-soft)">hobbies</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col gap-[14px] ">
+                                    <div class="flex justify-start items-center gap-[8px] px-[30px]">
+                                        <div class="flex justify-center items-center w-[25px] h-[25px]  rounded-[50%]" ><img class="animation-move w-[25px] h-[25px]" src="/My-Portfolio/assets/design-lwua9LAj.png" alt="design sites"></div>
+                                        <span data-i18n="sidebar.hobby_1" class="text-[12px] font-medium text-(--color-text-light) dark:text-(--color-cream)">Designing website interfaces</span>
+                                    </div>
+
+                                    <div class="flex justify-start items-center gap-[8px] px-[30px]">
+                                        <div class="flex justify-center items-center w-[25px] h-[25px]  rounded-[50%]" ><img class="animation-move w-[25px] h-[25px]" src="/My-Portfolio/assets/sports-BB_nQiKp.png" alt="sports"></div>
+                                        <span data-i18n="sidebar.hobby_2" class="text-[12px] font-medium text-(--color-text-light) dark:text-(--color-cream)">Engage in sports activities</span>
+                                    </div>
+
+                                    <div class="flex justify-start items-center gap-[8px] px-[30px]">
+                                        <div class="flex justify-center items-center w-[25px] h-[25px]  rounded-[50%]" ><img class="animation-move w-[25px] h-[25px]" src="/My-Portfolio/assets/reading-R_3K9N32.png" alt="reading"></div>
+                                        <span data-i18n="sidebar.hobby_3" class="text-[12px] font-medium text-(--color-text-light) dark:text-(--color-cream)">Reading books</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </aside>
                 </div>
-
-
             </div>
 
         </nav>
     </div>
 </header>
 
-<section class="container absolute top-[100px] left-[60px] flex flex-col gap-[20px] items-start">
+<section class="container mt-[40px] flex flex-col gap-[20px] items-start">
     <div>
         <a  href="./index.html"  target="_blank" id="buttonReturnToPortfolio" class=" bg-(--color-secondary) dark:bg-(--color-secondary-lightBrown2) rounded-[15px] cursor-pointer  flex  justify-center items-center gap-[10px] px-[8px] py-[2px]">
             <img alt="" class="w-[20px] h-auto" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAohJREFUeJztms9r02AYx79PktWLelG3oXRFWLdC6mRQDyoMBME/wT9AUPDovzIUBHeXXYc3tTvpcL3IFp04ukNBpId52Kk2yeNB0pW5/GjypLNv3s8taciT74fQ90ceQKPRaDQajUZTTCivG7darakrF6ZWyDetnnVus1qt9vKqlYVcBBw4zqxp+RsAGn/PsEOuuVK27cM86mXBkL7hgePMWpbfxCA8AJDNpv9MupYEogKC8AzUTv7GhIpkLSnEBESFBwACvZGqJYmIgLjwYLycW6y/lqglTWYB7fbOjGl5b0PDA2vlxfrTrHXyItMo0G7vzFh9fgeQHXLJWnmh/piI/Cx18iS1ABXCAykFqBIeSCFApfDAiAJUCw+MMArEhWfg1aSFBxK+AUnCzy3Un0xaeCCBAJXDAzECVA8PRAgoQnggREBRwgOnCChSeOCEgNhVHdAj4g3A4DE8myjM7BGwB9dYHd6ZGgjgZtPqXL38AcCtM3nCscFO9+j3cqPR6ANDE6HOtUt3oHx4ACB7+mLpdnB0PBNknrjXOjVDWQcCyj8OPwLYPpMHGieE3e5Rf+v4cAj1/wT5q9/DamVp6Vdw/p9hcH//83TJo/cqrfiiOHUiVCQJoVPhokiIXAwVQULsclh1CYk2RFSWkHhPUFUJI22Kqihh5G1x1SSk+jCikoTUn8ZUkZDp46gKEjL3CE26hMz9AfPzN7uea94nYC/kkkedb7svstbJC7EusbilNDMeVmo31qXqSSHWI3Tdtn+6rnEv7E0gAw+kakki2iUWKYHxRbKWFOJ9goEEAJ+Ccww0vdL559K1JMitVZZ53ex8r931PXIrtfrW/zoKaDQajUaj0WiKyh+2T2KAGNut0wAAAABJRU5ErkJggg==">
@@ -128,7 +273,7 @@
 </section>
 
 <!--SectionFilter-->
-<section>
+<section class="sticky z-20">
     <div id="backgroundForFilter" class="backgroundForFilter flex items-center justify-center fixed inset-0 bg-black/50 backdrop-blur-[5px] z-40 transition-opacity duration-300 ">
         <div id="filterContainer" class="filterContainer fixed w-[300px]  z-[50] bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown) top-[100px] left-[40px] pt-[20px] pb-[50px] transition-transform duration-300">
 
@@ -236,14 +381,14 @@
     </div>
 </section>
 
-<section class="mt-[90px] flex flex-col items-center justify-center gap-[30px]">
-    <div  class=" flex justify-center items-center"><h2 data-i18n="portfolio.title" class="relative subtitle subtitle-line uppercase font-medium text-[35px] text-(--color-cream)  leading-none">My Works</h2></div>
-    <p data-i18n="portfolio.subtitle" class=" max-w-[600px] w-[100%] text-center text-(--color-cream) text-[19px]">I hope you enjoy exploring my work! Take a look around :)</p>
+<section class="mt-[40px] flex flex-col items-center justify-center gap-[30px]">
+    <div  class=" flex justify-center items-center"><h2 data-i18n="portfolio.title" class="relative subtitle subtitle-line uppercase font-medium  text-[22px] md:text-[35px] text-(--color-cream)  leading-none">My Works</h2></div>
+    <p data-i18n="portfolio.subtitle" class=" max-w-[600px] w-[100%] text-center text-(--color-cream) px-[20px] text-[16px] md:text-[19px]">I hope you enjoy exploring my work! Take a look around :)</p>
 </section>
 
 
 <!--section portfolio-->
-<section class="container mt-[60px] mb-[60px]">
+<section class="container mt-[30px] md:mt-[60px] mb-[60px]">
     <div>
         <div id="projects-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-[46px]"></div>
     </div>
@@ -279,7 +424,7 @@
 
         <div class="flex flex-col gap-[15px]">
             <div class="flex items-center justify-between">
-                <a class="header-logo" href="./index.html" target="_blank" rel="noopener noreferrer"><img alt="Main page - Anna Zakharova" class="w-[40px] h-auto" src="/My-Portfolio/assets/logo-DWtN4wd1.png"></a>
+                <a class="header-logo" href=""><img alt="Main page - Anna Zakharova" class="w-[40px] h-auto" src="/My-Portfolio/assets/logo-DWtN4wd1.png"></a>
 
                 <div class="flex items-center  gap-[12px]">
                     <a href="https://github.com/Annet2804" target="_blank" rel="noopener noreferrer" class="w-[30px] h-[30px] bg-(--color-cream) rounded-[50%]"><img class="w-[30px] h-[30px] animation-scale" alt="" src="/My-Portfolio/assets/github-BB3bc4Zr.png"></a>
