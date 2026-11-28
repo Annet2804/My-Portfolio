@@ -10,7 +10,6 @@
     min-height: calc(100vh - 300px);
 
     @media (width >= 48rem) { /* планшети (768px) */
-
     }
 
     @media (width >= 64rem) { /* більші планшети / lg (1024px) */
@@ -22,9 +21,6 @@
     }
 }
 
-.hero-section-mobile{
-
-}
 
 /*blink cursor hero section*/
 @keyframes blink {
