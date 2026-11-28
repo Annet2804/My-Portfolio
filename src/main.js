@@ -5,6 +5,7 @@ import './style.css'
 // swiper
 //тільки основна сторінка
 
+
 document.addEventListener('DOMContentLoaded', () => {
 const swiperEl = document.querySelector('.mySwiper');
 if (swiperEl) {
@@ -46,64 +47,97 @@ scrollBtn.addEventListener('click', () => {
     });
 });}
 
+const burgerBtn = document.getElementById('burger-btn');
+const mobileSidebar = document.getElementById('mobile-sidebar');
+
+if(burgerBtn && mobileSidebar) {
+    burgerBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const isHidden = mobileSidebar.classList.contains('hidden');
+
+        if (isHidden) {
+            mobileSidebar.classList.remove('hidden', 'pointer-events-none');
+            requestAnimationFrame(() => {
+                mobileSidebar.classList.remove('translate-x-4');
+            });
+        } else {
+            mobileSidebar.classList.add('translate-x-4', 'pointer-events-none');
+            setTimeout(() => {
+                if (mobileSidebar.classList.contains('translate-x-4')) {
+                    mobileSidebar.classList.add('hidden');
+                }
+            }, 300);
+        }
+    });
+
+}
+
+
 //відкрити модальне вікно, на обох
 const openModalBtn = document.getElementById('openModalBtn');
 const modalWindow = document.getElementById('modalWindow');
 const form = document.getElementById('form');
 const closeBtn = document.getElementById('close');
 
+if(openModalBtn || modalWindow || form || closeBtn) {
 
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 300) {
-        scrollBtn.classList.remove('opacity-0', 'pointer-events-none');
-        scrollBtn.classList.add('opacity-100', 'pointer-events-auto');
-    } else {
-        scrollBtn.classList.add('opacity-0', 'pointer-events-none');
-        scrollBtn.classList.remove('opacity-100', 'pointer-events-auto');
-    }
-});
-
-
-scrollBtn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-});
-
-
-if (openModalBtn && modalWindow) {
-
-    openModalBtn.addEventListener('click', () => {
-        modalWindow.style.display = 'flex';
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            scrollBtn.classList.remove('opacity-0', 'pointer-events-none');
+            scrollBtn.classList.add('opacity-100', 'pointer-events-auto');
+        } else {
+            scrollBtn.classList.add('opacity-0', 'pointer-events-none');
+            scrollBtn.classList.remove('opacity-100', 'pointer-events-auto');
+        }
     });
 
-    // АВТОМАТИЧНЕ ВІДКРИТТЯ ЧЕРЕЗ 20 СЕКУНД ПІСЛЯ ЗАВАНТАЖЕННЯ
-    setTimeout(() => {
-        modalWindow.style.display = 'flex';
-    }, 50000); // 20000 мс = 20 секунд
 
-
-    modalWindow.addEventListener('click', () => {
-        modalWindow.style.display = 'none';
+    scrollBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    if (form) {
-        form.addEventListener('click', (e) => {
-            e.stopPropagation();
+
+    if (openModalBtn && modalWindow) {
+
+        openModalBtn.addEventListener('click', () => {
+            modalWindow.style.display = 'flex';
         });
-    }
 
-    if (closeBtn) {
-        closeBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
+        // АВТОМАТИЧНЕ ВІДКРИТТЯ ЧЕРЕЗ 20 СЕКУНД ПІСЛЯ ЗАВАНТАЖЕННЯ
+        setTimeout(() => {
+            modalWindow.style.display = 'flex';
+        }, 50000); // 20000 мс = 20 секунд
+
+
+        modalWindow.addEventListener('click', () => {
             modalWindow.style.display = 'none';
         });
+
+        if (form) {
+            form.addEventListener('click', (e) => {
+                e.stopPropagation();
+            });
+        }
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                modalWindow.style.display = 'none';
+            });
+        }
     }
+
+    if (form) {
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+        });
+    }
+
+
 }
 
-if (form) {
-    form.addEventListener('submit', (e) => {
-        e.preventDefault();
-    });
-}
+
+
 
 
 //зміна теми на обох
@@ -197,8 +231,8 @@ const translations = {
 
             title: "My skills",
             description: "I aim to create flexible, modern, and visually appealing websites that combine user-friendly design with clean, high-quality code",
-            skill_1: "Mobile-First Approach",
-            skill_2: "Rapid Dev Tailwind CSS",
+            skill_1: "Mobile-First",
+            skill_2: "Dev Tailwind",
             skill_3: "Pixel Perfect"
         },
 
@@ -338,9 +372,9 @@ const translations = {
 
             title: "Мої навички",
             description: "Прагну створювати гнучкі, сучасні та візуально привабливі сайти, які поєднують зручний дизайн із чистим та якісним кодом",
-            skill_1: "Підхід Mobile-First",
-            skill_2: "Швидка розробка на Tailwind CSS",
-            skill_3: "Піксель-перфект верстка"
+            skill_1: "Mobile-First",
+            skill_2: "Tailwind CSS",
+            skill_3: "Піксель-перфект"
         },
 
         why_me: {

@@ -9,18 +9,19 @@
 </head>
 <body>
 
-
 <!--  header -->
-<header class="sticky top-0 left-0 z-20 bg-(--color-block-main)  dark:bg-(--color-secondary-lightBrown2) h-[60px] flex items-center">
+<!--  header -->
+<header class="sticky top-0 left-0 z-20 bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) h-[60px] flex items-center">
     <div class="container w-full">
-        <nav class="flex items-center justify-between">
-            <a href="./index.html"  target="_blank" class="header-logo"  ><div class="w-[38px] h-auto"><img alt="Main page - Anna Zakharova" class="w-[38px] h-auto cover" src="src/assets/photos/section1/logo.png"></div></a>
-            <div class="header-nav flex items-center gap-[60px] tracking-[1.2px]">
-                <a href="./index.html#about" target="_blank" data-i18n="nav.about">ABOUT ME</a>
-                <a href="./index.html#skills" target="_blank" data-i18n="nav.skills">SKILLS</a>
-                <a href="./portfolio.html"  data-i18n="nav.portfolio">PORTFOLIO</a>
-                <a href="./index.html#contacts" target="_blank" data-i18n="nav.contacts">CONTACTS</a>
-
+        <nav class=" flex items-center justify-between">
+            <a class="header-logo"  href="./index.html"  ><div class="w-[38px] h-auto"><img alt="Main page - Anna Zakharova" class="w-[38px] h-auto cover" src="src/assets/photos/section1/logo.png"></div></a>
+            <div class=" flex items-center gap-[60px] tracking-[1.2px]">
+                <div class="hidden lg:flex header-nav  items-center gap-[60px] tracking-[1.2px]">
+                    <a href="#about" data-i18n="nav.about">ABOUT ME</a>
+                    <a href="#skills" data-i18n="nav.skills">SKILLS</a>
+                    <a href="./portfolio.html" target="_blank" data-i18n="nav.portfolio">PORTFOLIO</a>
+                    <a href="#contacts" data-i18n="nav.contacts">CONTACTS</a>
+                </div>
 
                 <div class="flex items-center justify-between gap-[14px]">
                     <!--          theme-->
@@ -99,16 +100,160 @@
                         </ul>
                     </div>
 
+                    <div class="block lg:hidden w-[30px] h-[30px] relative">
+                        <a id="burger-btn" class="block lg:hidden w-[30px] h-[30px] relative cursor-pointer"
+                        >
+                            <img class="w-[30px] h-[30px]" src="src/assets/photos/section1/menu.png" alt="Burger menu">
+                        </a> </div>
+                    <aside id="mobile-sidebar" class="hidden pointer-events-none translate-x-4 pointer-events-none
+    transition-all duration-300 ease-out absolute right-0 top-[60px] flex lg:hidden  min-w-[200px] max-w-[250px] w-full bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) py-[40px]">
+
+                        <div class="flex flex-col gap-[35px]">
+
+                            <div class="flex flex-col  items-start justify-start gap-[20px]">
+                                <div class="flex flex-col  items-start justify-start gap-[14px] px-[30px]">
+                                    <div class="flex items-end justify-start gap-[8px]">
+                                        <div class="w-[20px] h-[20px] "><img class="w-[20px] h-[20px] animate-bounce" src="src/assets/photos/section2/general_info/location.png" alt="location Sumy"></div>
+                                        <span data-i18n="sidebar.location" class=" font-medium text-[12px] text-(--color-text-light) dark:text-(--color-cream)">Sumy, Ukraine</span>
+                                    </div>
+
+                                    <div class="flex items-end justify-start gap-[8px]">
+                                        <div class="w-[20px] h-[20px]"><img src="src/assets/photos/section2/general_info/birthday.png" alt="birthday"></div>
+                                        <span data-i18n="sidebar.age" class="font-medium text-[12px] text-(--color-text-light) dark:text-(--color-cream)">23 y.o.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="flex flex-col items-center justify-center gap-[25px]">
+
+                                <div class="relative w-full h-[2px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown) ">
+                                    <div class="bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) p-[8px] absolute top-[-24px] left-[30px]">
+                                        <span data-i18n="sidebar.languages_title" class="font-medium uppercase text-[14px] text-(--color-text-soft)">Languages</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center justify-between gap-[20px] px-[10px]">
+
+                                    <div class="flex flex-col gap-[7px] items-center">
+                                        <div class="gradient-circle relative w-[50px] h-[50px] rounded-[50%]">
+                                            <div class="circle-language flex items-center justify-center absolute inset-[4px] rounded-[50%] bg-white dark:bg-(--color-secondary-dark-light)">
+                                                <span data-i18n="sidebar.native" class="font-bold text-[10px] leading-none text-(--color-main) dark:text-(--color-cream)">native</span>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <span data-i18n="sidebar.lang_ua" class="font-medium text-[11px] leading-tight text-(--color-text-light) dark:text-(--color-cream)">Ukraine</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col gap-[7px] items-center justify-center">
+                                        <div class="gradient-circle relative w-[50px] h-[50px] rounded-[50%]">
+                                            <div class="flex items-center justify-center absolute inset-[4px] rounded-[50%] bg-white dark:bg-(--color-secondary-dark-light)">
+                                                <span class="font-bold text-[13px] leading-none text-(--color-main) dark:text-(--color-cream)">B2</span>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <span data-i18n="sidebar.lang_en" class="font-medium text-[11px] leading-tight text-(--color-text-light) dark:text-(--color-cream)">English</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="flex flex-col gap-[25px]">
+
+                                <div class="relative w-full h-[2px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown) ">
+                                    <div class="bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2) p-[8px] absolute top-[-24px] left-[30px]">
+                                        <span data-i18n="sidebar.skills_title" class="font-medium uppercase text-[14px] text-(--color-text-soft) ">Skills</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col gap-[20px] px-[30px]">
+
+                                    <div class="flex flex-col gap-[3px] w-[190px]">
+                                        <div class="flex justify-between gap-[5px] items-center">
+                                            <span  class="text-[10px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">HTML/SCC/SAAS/Tailwind</span>
+                                            <span  class="text-[10px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">90%</span>
+                                        </div>
+                                        <div class="progress-container w-[190px] h-[9px] rounded-[5px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown)">
+                                            <div class=" relative overflow-hidden w-[180px] h-[9px] rounded-[5px] bg-red-600 dark:bg-(--color-secondary-dark-beige)">
+                                                <div class="progress-shine absolute top-0 bottom-0 w-[180px] bg-gradient-to-r from-transparent via-white/60 to-transparent -translate-x-full"></div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col gap-[3px] w-[190px]">
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">JavaScript/TypeScript</span>
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">80%</span>
+                                        </div>
+                                        <div class="progress-container w-[190px]  h-[9px] rounded-[5px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown)">
+                                            <div class=" relative overflow-hidden  w-[165px] h-[9px] rounded-[5px] bg-yellow-400 dark:bg-(--color-secondary-dark-beige)">
+
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+
+                                    <div class="flex flex-col gap-[3px] w-[190px]">
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">React</span>
+                                            <span class="text-[11px] font-medium  text-(--color-text-light) dark:text-(--color-cream)">80%</span>
+                                        </div>
+                                        <div class="progress-container w-[190px]  h-[9px] rounded-[5px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown)">
+                                            <div class=" relative overflow-hidden w-[165px] h-[9px] rounded-[5px] bg-green-400 dark:bg-(--color-secondary-dark-beige)">
+                                                <div class="progress-shine absolute top-0 bottom-0 w-[180px] bg-gradient-to-r from-transparent via-white/60 to-transparent -translate-x-full"></div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col gap-[25px]">
+                                <div class="relative  w-full h-[2px] bg-(--color-line) dark:bg-(--color-secondary-lightBrown) ">
+                                    <div class="bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown2)  p-[8px] absolute top-[-24px] left-[30px]">
+                                        <span data-i18n="sidebar.hobbies_title" class="font-medium uppercase text-[14px] text-(--color-text-soft)">hobbies</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col gap-[14px] ">
+                                    <div class="flex justify-start items-center gap-[8px] px-[30px]">
+                                        <div class="flex justify-center items-center w-[25px] h-[25px]  rounded-[50%]" ><img class="animation-move w-[25px] h-[25px]" src="src/assets/photos/section2/hobbies/design.png" alt="design sites"></div>
+                                        <span data-i18n="sidebar.hobby_1" class="text-[12px] font-medium text-(--color-text-light) dark:text-(--color-cream)">Designing website interfaces</span>
+                                    </div>
+
+                                    <div class="flex justify-start items-center gap-[8px] px-[30px]">
+                                        <div class="flex justify-center items-center w-[25px] h-[25px]  rounded-[50%]" ><img class="animation-move w-[25px] h-[25px]" src="src/assets/photos/section2/hobbies/sports.png" alt="sports"></div>
+                                        <span data-i18n="sidebar.hobby_2" class="text-[12px] font-medium text-(--color-text-light) dark:text-(--color-cream)">Engage in sports activities</span>
+                                    </div>
+
+                                    <div class="flex justify-start items-center gap-[8px] px-[30px]">
+                                        <div class="flex justify-center items-center w-[25px] h-[25px]  rounded-[50%]" ><img class="animation-move w-[25px] h-[25px]" src="src/assets/photos/section2/hobbies/reading.png" alt="reading"></div>
+                                        <span data-i18n="sidebar.hobby_3" class="text-[12px] font-medium text-(--color-text-light) dark:text-(--color-cream)">Reading books</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </aside>
                 </div>
-
-
             </div>
 
         </nav>
     </div>
 </header>
 
-<section class="container absolute top-[100px] left-[60px] flex flex-col gap-[20px] items-start">
+<section class="container mt-[40px] flex flex-col gap-[20px] items-start">
     <div>
         <a  href="./index.html"  target="_blank" id="buttonReturnToPortfolio" class=" bg-(--color-secondary) dark:bg-(--color-secondary-lightBrown2) rounded-[15px] cursor-pointer  flex  justify-center items-center gap-[10px] px-[8px] py-[2px]">
             <img alt="" class="w-[20px] h-auto" src="src/assets/photos/portfolio/closeFilter.png">
@@ -125,7 +270,7 @@
 </section>
 
 <!--SectionFilter-->
-<section>
+<section class="sticky z-20">
     <div id="backgroundForFilter" class="backgroundForFilter flex items-center justify-center fixed inset-0 bg-black/50 backdrop-blur-[5px] z-40 transition-opacity duration-300 ">
         <div id="filterContainer" class="filterContainer fixed w-[300px]  z-[50] bg-(--color-block-main) dark:bg-(--color-secondary-lightBrown) top-[100px] left-[40px] pt-[20px] pb-[50px] transition-transform duration-300">
 
@@ -233,14 +378,14 @@
     </div>
 </section>
 
-<section class="mt-[90px] flex flex-col items-center justify-center gap-[30px]">
-    <div  class=" flex justify-center items-center"><h2 data-i18n="portfolio.title" class="relative subtitle subtitle-line uppercase font-medium text-[35px] text-(--color-cream)  leading-none">My Works</h2></div>
-    <p data-i18n="portfolio.subtitle" class=" max-w-[600px] w-[100%] text-center text-(--color-cream) text-[19px]">I hope you enjoy exploring my work! Take a look around :)</p>
+<section class="mt-[40px] flex flex-col items-center justify-center gap-[30px]">
+    <div  class=" flex justify-center items-center"><h2 data-i18n="portfolio.title" class="relative subtitle subtitle-line uppercase font-medium  text-[22px] md:text-[35px] text-(--color-cream)  leading-none">My Works</h2></div>
+    <p data-i18n="portfolio.subtitle" class=" max-w-[600px] w-[100%] text-center text-(--color-cream) px-[20px] text-[16px] md:text-[19px]">I hope you enjoy exploring my work! Take a look around :)</p>
 </section>
 
 
 <!--section portfolio-->
-<section class="container mt-[60px] mb-[60px]">
+<section class="container mt-[30px] md:mt-[60px] mb-[60px]">
     <div>
         <div id="projects-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-[46px]"></div>
     </div>
@@ -276,7 +421,7 @@
 
         <div class="flex flex-col gap-[15px]">
             <div class="flex items-center justify-between">
-                <a class="header-logo" href="./index.html" target="_blank" rel="noopener noreferrer"><img alt="Main page - Anna Zakharova" class="w-[40px] h-auto" src="src/assets/photos/section1/logo.png"></a>
+                <a class="header-logo" href=""><img alt="Main page - Anna Zakharova" class="w-[40px] h-auto" src="src/assets/photos/section1/logo.png"></a>
 
                 <div class="flex items-center  gap-[12px]">
                     <a href="https://github.com/Annet2804" target="_blank" rel="noopener noreferrer" class="w-[30px] h-[30px] bg-(--color-cream) rounded-[50%]"><img class="w-[30px] h-[30px] animation-scale" alt="" src="src/assets/photos/section2/contacts/github.png"></a>

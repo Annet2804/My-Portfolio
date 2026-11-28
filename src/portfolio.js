@@ -9,18 +9,18 @@ import monStuImg from './assets/photos/works/MonovisionStudio.png';
 import aliImg from './assets/photos/works/Ali.jpg';
 
 const projects = [
-    {
-        id: 1,
-        title: "ABC Auto Landing Page",
-        shortDescription: "A sleek, responsive car dealership landing page built with Tailwind CSS",
-        description: "A modern, responsive landing page for an official car dealership. The UI features dynamic promo banners, brand-filtered catalog listings, customer review sections, and interactive elements like a car loan calculator. Built with HTML, CSS, and Tailwind CSS, focusing on clean layout structure, crisp visual hierarchy, and cross-device responsiveness.",
-        year: "13 June 2025",
-        date: "2025-06-13",
-        technologies: ["HTML", "CSS", "Tailwind CSS"],
-        image: carImg,
-        github: "https://github.com/Annet2804/SiteCar.git",
-        live: "https://annet2804.github.io/SiteCar/"
-    },
+    // {
+    //     id: 1,
+    //     title: "ABC Auto Landing Page",
+    //     shortDescription: "A sleek, responsive car dealership landing page built with Tailwind CSS",
+    //     description: "A modern, responsive landing page for an official car dealership. The UI features dynamic promo banners, brand-filtered catalog listings, customer review sections, and interactive elements like a car loan calculator. Built with HTML, CSS, and Tailwind CSS, focusing on clean layout structure, crisp visual hierarchy, and cross-device responsiveness.",
+    //     year: "13 June 2025",
+    //     date: "2025-06-13",
+    //     technologies: ["HTML", "CSS", "Tailwind CSS"],
+    //     image: carImg,
+    //     github: "https://github.com/Annet2804/SiteCar.git",
+    //     live: "https://annet2804.github.io/SiteCar/"
+    // },
     {
         id: 2,
         title: "Ceramic Soul Landing Page",

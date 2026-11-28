@@ -41,3 +41,16 @@
 }
 
 
+.hero-img--dark {
+    display: none;
+}
+
+.dark {
+    .hero-img--light {
+        display: none;
+    }
+
+    .hero-img--dark {
+        display: block;
+    }
+}
